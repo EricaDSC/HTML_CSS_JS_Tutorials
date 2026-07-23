@@ -1,24 +1,48 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+    <!-- The spellbook's metadata. -->
     <meta charset="UTF-8">
+
+    <!-- Ensures the page scales correctly on all devices. -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>JQuery</title>
+
+    <title>jQuery Refresher</title>
+
+    <!-- Equip the page with its styles. -->
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
+
+    <!-- Our hero element. Most examples will cast spells on this heading. -->
     <h1>A Title</h1>
 
-    <button>click</button>
-    <button>click</button>
-    <button>click</button>
-    <button>click</button>
-    <button>click</button>
+    <!-- A party of buttons used throughout the lesson. -->
+    <button>Click</button>
+    <button>Click</button>
+    <button>Click</button>
+    <button>Click</button>
+    <button>Click</button>
 
-    <a href="www.google.com"> search </a>
-    <input type="test" title="test">
-    <!-- In the body, above the index.js script tag because html is read from top to bottom, so we need to retieve the jquery lib BEFORE we hit the javascript file -->
+    <!-- A simple anchor for attribute manipulation examples. -->
+    <a href="https://www.google.com">Search</a>
+
+    <!-- An input field for keyboard event examples. -->
+    <input type="text" title="Practice input">
+
+    <!--
+        Summon the jQuery library before our own script.
+
+        HTML is parsed from top to bottom, so jQuery must arrive
+        before index.js attempts to cast any jQuery spells.
+    -->
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+    <!-- Our own spellbook (JavaScript). -->
     <script src="./index.js"></script>
+
 </body>
+
 </html>
