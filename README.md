@@ -1,4 +1,4 @@
-# :milky_way: HTMLO_CSS_JS_TUTORIALS :milky_way:
+# :milky_way: HTML_CSS_JS_TUTORIALS :milky_way:
 
 ### :woman: By : Erica dSC
 
