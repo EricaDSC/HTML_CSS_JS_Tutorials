@@ -1,0 +1,603 @@
+/* ======================================================
+   CSS GRIMOIRE
+
+   The styling spellbook of the web.
+
+   HTML creates the structure of the realm.
+   CSS transforms that structure into a living world.
+
+   CSS controls:
+   - Appearance
+   - Layout
+   - Spacing
+   - Colors
+   - Typography
+   - Animations
+
+   Topics covered:
+   - CSS Syntax
+   - Selectors
+   - Properties
+   - Colors
+   - Units
+   - Box Model
+   - Layout
+   - Flexbox
+   - Grid
+   - Responsive Design
+   - Animations
+   ====================================================== */
+
+
+
+/* ======================================================
+   CSS SYNTAX
+   ====================================================== */
+
+
+/*
+   A CSS rule consists of:
+
+   selector {
+       property: value;
+   }
+
+
+   selector:
+       Chooses which element receives the spell.
+
+
+   property:
+       The characteristic being changed.
+
+
+   value:
+       The new appearance or behaviour.
+*/
+
+
+h1 {
+
+    color: purple;
+
+}
+
+
+/*
+   This spell targets every h1 element
+   and changes its text color.
+*/
+
+
+
+
+
+/* ======================================================
+   SELECTORS
+   ====================================================== */
+
+
+/*
+   Selectors determine which elements
+   receive our enchantments.
+*/
+
+
+/* Element selector */
+
+p {
+
+    color: black;
+
+}
+
+
+/*
+   Targets every paragraph element.
+*/
+
+
+
+/* Class selector */
+
+.hero {
+
+    color: gold;
+
+}
+
+
+/*
+   Classes allow multiple elements
+   to share the same enchantment.
+
+   HTML:
+
+   <p class="hero">
+*/
+
+
+
+/* ID selector */
+
+#dragon {
+
+    color: red;
+
+}
+
+
+/*
+   IDs target one unique element.
+
+   Usually only one element
+   should have a specific ID.
+*/
+
+
+
+
+
+/* ======================================================
+   COLORS
+   ====================================================== */
+
+
+/*
+   CSS can describe colors
+   using different magical forms.
+*/
+
+
+h1 {
+
+    color: #6a0dad;
+
+}
+
+
+/*
+   Hexadecimal colors.
+
+   Format:
+
+   #RRGGBB
+*/
+
+
+
+body {
+
+    background-color: rgb(240, 240, 240);
+
+}
+
+
+/*
+   RGB values:
+
+   Red
+   Green
+   Blue
+*/
+
+
+
+
+
+/* ======================================================
+   MEASUREMENT UNITS
+   ====================================================== */
+
+
+/*
+   CSS uses different units
+   to measure size and distance.
+*/
+
+
+.card {
+
+    width: 300px;
+
+}
+
+
+/*
+   px:
+   Fixed pixel measurement.
+*/
+
+
+.container {
+
+    width: 50%;
+
+}
+
+
+/*
+   %:
+   Relative to the parent element.
+*/
+
+
+
+.title {
+
+    font-size: 2rem;
+
+}
+
+
+/*
+   rem:
+
+   Relative to the root font size.
+
+   Useful for scalable designs.
+*/
+
+
+
+
+
+/* ======================================================
+   TYPOGRAPHY
+   ====================================================== */
+
+
+body {
+
+    font-family: Arial, sans-serif;
+
+}
+
+
+/*
+   Changes the written appearance
+   of the realm's text.
+*/
+
+
+h1 {
+
+    font-size: 3rem;
+    font-weight: bold;
+
+}
+
+
+/*
+   Controls:
+
+   font-size:
+       Size of text.
+
+   font-weight:
+       Thickness of text.
+*/
+
+
+
+
+
+/* ======================================================
+   THE BOX MODEL
+   ====================================================== */
+
+
+/*
+   Every HTML element is a magical container.
+
+   The box model has four layers:
+
+   +----------------+
+   |    Margin      |
+   |  +----------+  |
+   |  | Border   |  |
+   |  | +------+ |  |
+   |  | |Content| | |
+   |  | +------+ |  |
+   |  +----------+  |
+   +----------------+
+
+*/
+
+
+.card {
+
+    width: 300px;
+
+    padding: 20px;
+
+    border: 2px solid black;
+
+    margin: 30px;
+
+}
+
+
+/*
+   Content:
+       The actual element.
+
+   Padding:
+       Space inside the container.
+
+   Border:
+       The container's edge.
+
+   Margin:
+       Space outside the container.
+*/
+
+
+
+
+
+/* ======================================================
+   DISPLAY
+   ====================================================== */
+
+
+/*
+   Display determines how elements
+   occupy space in the realm.
+*/
+
+
+span {
+
+    display: block;
+
+}
+
+
+/*
+   block:
+
+   Takes the full available width.
+*/
+
+
+div {
+
+    display: inline;
+
+}
+
+
+/*
+   inline:
+
+   Shares space with other elements.
+*/
+
+
+
+
+
+/* ======================================================
+   POSITIONING
+   ====================================================== */
+
+
+.floating-card {
+
+    position: relative;
+
+}
+
+
+/*
+   Establishes a positioning reference.
+*/
+
+
+.dragon {
+
+    position: absolute;
+
+    top: 20px;
+
+    right: 20px;
+
+}
+
+
+/*
+   Absolute positioning allows
+   an element to move freely
+   inside its positioned parent.
+*/
+
+
+
+
+
+/* ======================================================
+   FLEXBOX
+   ====================================================== */
+
+
+/*
+   Flexbox is a layout enchantment
+   for arranging items in rows
+   or columns.
+*/
+
+
+.party {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+}
+
+
+/*
+   justify-content:
+
+       Controls horizontal alignment.
+
+
+   align-items:
+
+       Controls vertical alignment.
+*/
+
+
+
+
+
+/* ======================================================
+   CSS GRID
+   ====================================================== */
+
+
+/*
+   Grid creates structured layouts
+   using rows and columns.
+*/
+
+
+.map {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+}
+
+
+/*
+   Creates two equal columns.
+
+   fr = fraction of available space.
+*/
+
+
+
+
+
+/* ======================================================
+   TRANSITIONS
+   ====================================================== */
+
+
+/*
+   Transitions create smooth changes
+   between states.
+*/
+
+
+.button {
+
+    background: blue;
+
+    transition: 0.3s;
+
+}
+
+
+
+.button:hover {
+
+    background: purple;
+
+}
+
+
+/*
+   The element smoothly transforms
+   when the cursor approaches.
+*/
+
+
+
+
+
+/* ======================================================
+   ANIMATIONS
+   ====================================================== */
+
+
+/*
+   Animations allow elements
+   to perform repeating spells.
+*/
+
+
+@keyframes glow {
+
+
+    from {
+
+        opacity: 0.5;
+
+    }
+
+
+    to {
+
+        opacity: 1;
+
+    }
+
+}
+
+
+
+.magic-orb {
+
+    animation: glow 2s infinite;
+
+}
+
+
+/*
+   The animation spell:
+
+   @keyframes:
+       Defines the transformation.
+
+   animation:
+       Applies the transformation.
+*/
+
+
+
+
+
+/* ======================================================
+   RESPONSIVE DESIGN
+   ====================================================== */
+
+
+/*
+   Media queries allow the realm
+   to adapt to different devices.
+*/
+
+
+@media (max-width: 600px) {
+
+
+    .container {
+
+        width: 100%;
+
+    }
+
+
+}
+
+
+/*
+   When the screen becomes smaller,
+   apply different styling rules.
+*/
