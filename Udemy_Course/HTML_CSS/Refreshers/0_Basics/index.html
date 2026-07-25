@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+
+<!-- ======================================================
+     HTML GRIMOIRE
+
+     The foundation spellbook of the web.
+
+     HTML (HyperText Markup Language) defines the structure
+     of every webpage.
+
+     It tells the browser what each piece of content is:
+     headings, paragraphs, images, links, forms, and more.
+
+     Think of HTML as the framework of a castle.
+     CSS decorates it.
+     JavaScript brings it to life.
+
+     Topics covered:
+     - Document Structure
+     - Attributes
+     - Head Metadata
+     - Text Elements
+     - Links & Media
+     - Lists
+     - Tables
+     - Forms
+     - Semantic HTML
+     ====================================================== -->
+
+<html lang="en">
+
+<!-- ======================================================
+     THE HTML ELEMENT
+     ====================================================== -->
+
+<!--
+    The root element of every HTML document.
+
+    Everything on the page lives inside <html>.
+
+    lang="en"
+
+    Tells browsers, search engines,
+    and accessibility tools that
+    this document is written in English.
+-->
+<!-- ======================================================
+            THE HEAD
+            ====================================================== -->
+
+<!--
+        The hidden chamber of the webpage.
+
+        The head stores metadata about the page.
+
+        Visitors do not normally see these elements,
+        but browsers and search engines rely on them.
+    -->
+<head>
+    <meta charset="UTF-8">
+  
+    <!--
+        Character encoding spell.
+
+        UTF-8 supports almost every character
+        used around the world.
+    -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!--
+        Responsive design enchantment.
+
+        Ensures the page scales correctly
+        on phones, tablets, and desktops.
+    -->
+
+    <title>HTML Grimoire</title>
+
+    <!--
+        Appears in the browser tab.
+    -->
+
+    <link rel="stylesheet" href="style.css">
+
+    <!--
+        Summons the CSS spellbook.
+
+        HTML creates the structure.
+        CSS controls the appearance.
+    -->
+
+    <!-- Optional favicon -->
+
+    <!--
+    <link
+        rel="icon"
+        href="favicon.ico"
+    >
+    -->
+
+</head>
+
+<body>
+
+    <!-- ======================================================
+     THE BODY
+     ====================================================== -->
+
+    <!--
+    The visible realm.
+
+    Everything users see and interact with
+    belongs inside the body.
+-->
+
+
+
+    <!-- ======================================================
+     ATTRIBUTES
+     ====================================================== -->
+
+    <!--
+
+Attributes provide additional information
+about HTML elements.
+
+They always appear inside the opening tag.
+
+Example:
+
+<img
+    src="dragon.png"
+    alt="Dragon"
+    width="300"
+>
+
+Common attributes:
+
+id
+class
+href
+src
+alt
+title
+type
+name
+placeholder
+disabled
+required
+
+Think of attributes as magical properties
+that grant elements additional abilities.
+
+-->
+
+
+
+    <!-- ======================================================
+     HEADINGS
+     ====================================================== -->
+
+    <h1>The HTML Grimoire</h1>
+
+    <!--
+    Highest level heading.
+
+    Usually appears once per page.
+
+    Heading hierarchy:
+
+    h1
+      h2
+        h3
+          h4
+            h5
+              h6
+
+    Choose headings based on importance,
+    not their visual size.
+-->
+
+    <h2>Chapter One</h2>
+
+    <h3>Learning the Foundations</h3>
+
+
+
+    <!-- ======================================================
+     TEXT ELEMENTS
+     ====================================================== -->
+
+    <p>
+        Welcome, adventurer.
+
+        This is a paragraph.
+
+        Paragraphs are used for readable
+        blocks of content.
+    </p>
+
+    <strong>Important knowledge</strong>
+
+    <!--
+    Strong emphasis.
+
+    Usually displayed bold.
+
+    Also communicates importance
+    to screen readers.
+-->
+
+    <em>Ancient wisdom</em>
+
+    <!--
+    Emphasized text.
+
+    Usually displayed italic.
+-->
+
+    <br>
+
+    <!--
+    Line break.
+
+    Starts a new line without
+    creating a new paragraph.
+
+    Use sparingly.
+-->
+
+    <hr>
+
+    <!--
+    Horizontal rule.
+
+    Represents a thematic break
+    between sections.
+-->
+
+
+
+    <!-- ======================================================
+     VOID ELEMENTS
+     ====================================================== -->
+
+    <!--
+
+Void elements do not have
+closing tags.
+
+Examples:
+
+<br>
+<hr>
+<img>
+<input>
+<meta>
+<link>
+
+-->
+
+
+
+    <!-- ======================================================
+     LINKS
+     ====================================================== -->
+
+    <a href="https://example.com">
+        Enter the portal
+    </a>
+
+    <!--
+    Anchor element.
+
+    Creates hyperlinks.
+
+    href
+        Destination of the portal.
+-->
+
+
+
+    <!-- ======================================================
+     IMAGES
+     ====================================================== -->
+
+    <img src="dragon.png" alt="A dragon guarding treasure" loading="lazy">
+
+    <!--
+    Displays an image.
+
+    src
+        Image location.
+
+    alt
+        Description for accessibility.
+
+    loading="lazy"
+
+        Delays loading until needed,
+        improving performance.
+-->
+
+
+
+    <!-- ======================================================
+     LISTS
+     ====================================================== -->
+
+    <h2>Adventurer Inventory</h2>
+
+    <ul>
+
+        <!--
+        Unordered list.
+
+        Used when order
+        is not important.
+    -->
+
+        <li>Sword</li>
+        <li>Potion</li>
+        <li>Spellbook</li>
+
+    </ul>
+
+    <ol>
+
+        <!--
+        Ordered list.
+
+        Used when
+        sequence matters.
+    -->
+
+        <li>Accept quest</li>
+        <li>Gather supplies</li>
+        <li>Complete quest</li>
+
+    </ol>
+
+
+
+    <!-- ======================================================
+     TABLES
+     ====================================================== -->
+
+    <table>
+
+        <!--
+        Tables display related data
+        using rows and columns.
+    -->
+
+        <caption>
+            Spell Power Reference
+        </caption>
+
+        <!--
+        Describes the table's purpose.
+    -->
+
+        <thead>
+
+            <tr>
+
+                <th scope="col">Spell</th>
+                <th scope="col">Power</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody>
+
+            <tr>
+
+                <td>Fireball</td>
+                <td>100</td>
+
+            </tr>
+
+            <tr>
+
+                <td>Ice Blast</td>
+                <td>80</td>
+
+            </tr>
+
+        </tbody>
+
+    </table>
+
+
+
+    <!-- ======================================================
+     GENERIC CONTAINERS
+     ====================================================== -->
+
+    <div>
+
+        <!--
+        Generic block-level container.
+
+        Use when no semantic element
+        better describes the content.
+    -->
+
+    </div>
+
+    <span>
+
+        <!--
+        Generic inline container.
+
+        Useful for styling or scripting
+        small portions of text.
+    -->
+
+    </span>
+
+    <!-- ======================================================
+         FORMS
+         ====================================================== -->
+    
+    <h2>Quest Registration</h2>
+    
+    <form action="#" method="post">
+    
+        <!--
+            Forms collect information from users.
+    
+            Common uses include:
+            - Login
+            - Registration
+            - Contact pages
+            - Search
+            - Checkout
+    
+            action
+                Where the form data is sent.
+    
+            method
+                How the data is sent.
+    
+                GET  = visible in the URL
+                POST = sent in the request body
+        -->
+    
+        <fieldset>
+    
+            <legend>Adventurer Information</legend>
+    
+            <!--
+                fieldset groups related form controls.
+    
+                legend provides a title
+                for the group.
+            -->
+    
+            <label for="adventurer-name">
+    
+                Adventurer Name
+    
+            </label>
+    
+            <input id="adventurer-name" name="adventurer-name" type="text" placeholder="Enter your name" required>
+    
+            <!--
+                Input element.
+    
+                Common input types:
+    
+                text
+                password
+                email
+                number
+                date
+                checkbox
+                radio
+                file
+                color
+                range
+                submit
+    
+                required
+    
+                    Prevents submission until
+                    the field has a value.
+            -->
+    
+            <br><br>
+    
+            <label for="guild">
+    
+                Choose Your Guild
+    
+            </label>
+    
+            <select id="guild" name="guild">
+    
+                <option>Mage</option>
+                <option>Warrior</option>
+                <option>Rogue</option>
+    
+            </select>
+    
+            <!--
+                select creates
+                a dropdown menu.
+            -->
+    
+            <br><br>
+    
+            <label for="backstory">
+    
+                Your Backstory
+    
+            </label>
+    
+            <textarea id="backstory" name="backstory" rows="4" cols="40" placeholder="Tell your tale..."></textarea>
+    
+            <!--
+                textarea allows
+                multi-line text input.
+            -->
+    
+            <br><br>
+    
+            <button type="submit">
+    
+                Begin Quest
+    
+            </button>
+    
+            <!--
+                Button types:
+    
+                submit
+                    Sends the form.
+    
+                reset
+                    Clears the form.
+    
+                button
+                    Performs custom JavaScript.
+            -->
+    
+        </fieldset>
+    
+    </form>
+    
+    
+    
+    <!-- ======================================================
+         SEMANTIC HTML
+         ====================================================== -->
+    
+    <!--
+        Semantic HTML gives meaning
+        to different sections of a webpage.
+    
+        This improves:
+    
+        - Accessibility
+        - Search Engine Optimization (SEO)
+        - Readability
+        - Maintainability
+    
+        Prefer semantic elements over generic
+        divs whenever possible.
+    -->
+    
+    <header>
+    
+        <!--
+            Usually contains:
+    
+            - Logo
+            - Site title
+            - Navigation
+        -->
+    
+        <h2>The HTML Grimoire</h2>
+    
+    </header>
+    
+    
+    
+    <nav>
+    
+        <!--
+            Navigation section.
+    
+            Contains important links
+            around the website kingdom.
+        -->
+    
+        <a href="#">Home</a>
+        <a href="#">Lessons</a>
+        <a href="#">Resources</a>
+    
+    </nav>
+    
+    
+    
+    <main>
+    
+        <!--
+            The primary content.
+    
+            A page should generally contain
+            only ONE main element.
+        -->
+    
+        <section>
+    
+            <!--
+                Groups related content
+                into logical sections.
+            -->
+    
+            <h2>HTML Fundamentals</h2>
+    
+            <p>
+                Every web adventure begins
+                with solid HTML.
+            </p>
+    
+        </section>
+    
+    
+    
+        <article>
+    
+            <!--
+                Self-contained content.
+    
+                Examples:
+    
+                - Blog post
+                - News article
+                - Forum post
+                - Product review
+            -->
+    
+            <h3>What Makes HTML Semantic?</h3>
+    
+            <p>
+                Choosing meaningful elements
+                makes your code easier for both
+                humans and machines to understand.
+            </p>
+    
+        </article>
+    
+    
+    
+        <aside>
+    
+            <!--
+                Secondary content.
+    
+                Often used for:
+    
+                - Sidebars
+                - Advertisements
+                - Related links
+                - Extra information
+            -->
+    
+            <p>
+    
+                💡 Tip:
+                Semantic HTML improves accessibility.
+    
+            </p>
+    
+        </aside>
+    
+    </main>
+    
+    
+    
+    <footer>
+    
+        <!--
+            Closing section.
+    
+            Common contents:
+    
+            - Copyright
+            - Contact information
+            - Social links
+            - Privacy policy
+        -->
+    
+        <p>
+    
+            © 2026 HTML Grimoire
+    
+        </p>
+    
+    </footer>
+    
+    
+    
+    <!-- ======================================================
+         JAVASCRIPT CONNECTION
+         ====================================================== -->
+    
+    <script src="index.js"></script>
+    
+    <!--
+        Summons the JavaScript spellbook.
+    
+        JavaScript brings the page to life.
+    
+        Scripts are commonly placed just before
+        the closing </body> tag because:
+    
+        1. HTML loads first.
+        2. The browser builds the DOM.
+        3. JavaScript can safely interact
+           with existing elements.
+    
+        This also improves perceived page loading.
+    -->
+    
+    
+    
+    <!-- ======================================================
+         HTML BEST PRACTICES
+         ====================================================== -->
+    
+    <!--
+    
+    ✓ Use semantic HTML whenever possible.
+    
+    ✓ Keep heading levels in order.
+    
+    ✓ Always provide alt text for images.
+    
+    ✓ Associate labels with form inputs.
+    
+    ✓ Prefer CSS for presentation.
+    
+    ✓ Prefer JavaScript for behaviour.
+    
+    ✓ Use meaningful class and id names.
+    
+    ✓ Validate your HTML regularly.
+    
+    ✓ Indent consistently.
+    
+    ✓ Write comments that explain WHY,
+      not just WHAT.
+    
+    Remember:
+    
+    HTML builds the kingdom.
+    CSS decorates the kingdom.
+    JavaScript brings the kingdom to life.
+    
+    -->
+    
+    </body>
+    
+    </html>
