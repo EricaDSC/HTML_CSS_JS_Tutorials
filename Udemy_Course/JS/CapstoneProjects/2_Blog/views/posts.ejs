@@ -1,0 +1,33 @@
+<%- include("partials/header.ejs") %>
+
+<article class="blog-post">
+    <div class="container">
+        <h2 class="display-5 link-body-emphasis mb-1"><%= post.title %></h2>
+    </div>
+    <br>
+    <img src="<%= post.link_to_image %>" alt="<%= post.title %>" class="blog-cover">
+    <br>
+    <div class="container">
+        <br>
+
+        <div class="col-3">
+            <p class="blog-post-meta">
+                <%= post.created_on %> by <%= post.author %>
+            </p>
+        </div>
+        <div class="col-3">
+            <p class="blog-post-meta">
+                <a href="/posts/<%=id%>/edit">edit</a>
+                <a href="/posts/<%=id%>/delete">delete</a>
+            </p>
+        </div>
+
+
+        <hr>
+        <br>
+        <p class="blog-body"><%- post.body.replace(/\r?\n/g, "<br>" ) %></p>
+    </div>
+
+</article>
+
+<%- include("partials/footer.ejs") %>
