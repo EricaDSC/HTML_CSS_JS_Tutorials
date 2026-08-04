@@ -1,0 +1,90 @@
+
+.bodoni-moda-title {
+    font-family: "Bodoni Moda", serif;
+    font-optical-sizing: uset;
+    font-weight: 700;
+    font-style: normal;
+    color: #2A3D45;
+}
+
+body{
+    background-color: #f2f7f2;
+}
+
+h1, h2{
+    color: #2A3D45;
+}
+
+.scribble-card {
+    position: relative;
+    padding: 3rem;
+}
+
+
+.scribble-border {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+
+.scribble-border path {
+    fill: none;
+    stroke: #69A297;
+    stroke-width: 1;
+}
+
+
+.content {
+    position: relative;
+}
+
+.right{
+    text-align: right;
+}
+
+.text-primary-emphasis {
+    color: #a16874 !important;
+}
+
+.shadow-sm {
+    box-shadow: #2A3D45 !important;
+}
+
+.mb-0{
+    color: #69A297;
+}
+
+.card-text{
+    color: #84B59F;
+}
+.text-body-secondary{
+        --bs-text-opacity: 1;
+        color: #82b0a7 !important;
+}
+
+
+.blog-body {
+    white-space: pre-wrap;
+    
+}
+
+.blog-cover {
+    width: 100%;
+    height: 20rem;
+    object-fit: cover;
+}
+
+.bg-body-tertiary{
+    width: 100%;
+    bottom: 0;
+    background-color: #f2f7f2 !important;
+
+}
+
+.bg-body-secondary{
+    --bs-bg-opacity: 50;
+    background-color: rgba(#50808E, var(--bs-bg-opacity)) !important;
+}

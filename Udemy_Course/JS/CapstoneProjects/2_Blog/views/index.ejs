@@ -1,0 +1,60 @@
+<%- include("partials/header.ejs") %>
+<div class="container">
+
+<div class="scribble-card">
+
+    <svg class="scribble-border" viewBox="0 0 100 100" preserveAspectRatio="none">
+        <path d="
+            M5 5
+            Q20 2 35 5
+            T65 5
+            T95 5
+            Q98 20 95 35
+            T95 65
+            T95 95
+            Q80 98 65 95
+            T35 95
+            T5 95
+            Q2 80 5 65
+            T5 35
+            T5 5
+            Z
+        " />
+    </svg>
+    
+        <div class="p-4 p-md-5 mb-4 rounded text-body-emphasis bg-body-secondary content">
+            <div class="col-lg-6 px-0">
+                <h1 class="display-4 fst-italic bodoni-moda-title">Welcome to Bloggity Blog!</h1>
+                <% if(locals.posts.length < 1){ %>
+                    <br>
+                    <p class="lead mb-0"><a href="/posts/new" class="text-body-emphasis fw-bold">Create Your First Post</a></p>
+                    <% } %>
+            </div>
+        </div>
+    </div>
+
+
+
+<% for(let i = 0; i < posts.length; i++){ %>
+    <div class="row mb-2">
+        <div class="col-md-6">
+            <div class="row g-0 border rounded overflow-hidden flex-md-row mb-4 shadow-sm h-md-250 position-relative">
+                <div class="col p-4 d-flex flex-column position-static"> <strong
+                        class="d-inline-block mb-2 text-primary-emphasis"><%=posts[i].category.toUpperCase()%></strong>
+                    <h3 class="mb-0"><%=posts[i].title%></h3>
+                    <div class="mb-1 text-body-secondary"><%=posts[i].created_on%></div>
+                    <p class="card-text mb-auto"><%= posts[i].synopsis%></p>
+                    <br>
+                    <a href="/posts/<%= i %>" class="icon-link gap-1 icon-link-hover stretched-link link-secondary">
+                        Continue reading
+                        <svg class="bi" aria-hidden="true">
+                            <use xlink:href="#chevron-right"></use>
+                        </svg> </a>
+                </div>
+          
+            </div>
+        </div>
+    </div>
+<% } %>
+<%- include("partials/footer.ejs") %>
+

@@ -1,0 +1,27 @@
+<%- include("partials/header.ejs") %>
+
+    <div class="col-md-6 container">
+        <div class="row g-0 border rounded overflow-hidden flex-md-row mb-4 shadow-sm h-md-250 position-relative">
+    
+            <% for(let i=0; i < posts.length; i++){ %>
+                <div class="col p-4 d-flex flex-column position-static"> <strong
+                        class="d-inline-block mb-2 text-primary-emphasis"><%=posts[i].category.toUpperCase()%></strong>
+                    <h3 class="mb-0">
+                        <%=posts[i].title%>
+                    </h3>
+                    <div class="mb-1 text-body-secondary">
+                        <%=posts[i].created_on%>
+                    </div>
+                    <p class="card-text mb-auto">
+                        <%= posts[i].synopsis%>
+                    </p>
+                    <a href="/posts/<%= i %>" class="icon-link gap-1 icon-link-hover stretched-link">
+                        Continue reading
+                        <svg class="bi" aria-hidden="true">
+                            <use xlink:href="#chevron-right"></use>
+                        </svg> </a>
+                </div>
+            <% } %>
+        </div>
+    </div>
+<%- include("partials/footer.ejs") %>
