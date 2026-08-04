@@ -5,12 +5,12 @@
     
         <div class="mb-3">
             <label class="form-label">Title</label>
-            <input type="text" class="form-control" name="title" value="<%= is_new ? '': posts[id].title%>" required>
+            <input type="text" class="form-control" name="title" value="<%= is_new ? '': post.title%>" required>
         </div>
     
         <div class="mb-3">
             <label class="form-label">Author</label>
-            <input type="text" class="form-control" name="author" value="<%= is_new ? '' : posts[id].author%>" required>
+            <input type="text" class="form-control" name="author" value="<%= is_new ? '' : post.author%>" required>
         </div>
     
         <div class="mb-3">
@@ -20,7 +20,7 @@
             </label>
         
             <input list="category-options" id="category" class="form-control" name="category"
-                placeholder="Choose or create a category" value="<%= is_new ? '' : posts[id].category%>"required>
+                placeholder="Choose or create a category" value="<%= is_new ? '' : post.category%>"required>
         
             <datalist id="category-options">
         
@@ -36,12 +36,12 @@
     
         <div class="mb-3">
             <label class="form-label">Link to image</label>
-            <input type="text" class="form-control" name="image" value="<%= is_new ? '':posts[id].link_to_image %>">
+            <input type="text" class="form-control" name="image" value="<%= is_new ? '':post.link_to_image %>">
         </div>
     
         <div class="mb-3">
             <label class="form-label">Content</label>
-            <textarea class="form-control" rows="10" name="content" value="<%= is_new ? '' : posts[id].body %>" required></textarea>
+            <textarea class="form-control" rows="10" name="content" required><%= is_new ? '' : post.body %></textarea>
         </div>
     
     <button class="btn btn-primary" type="submit">

@@ -8,8 +8,8 @@ const month = ["January","February","March","April","May","June","July","August"
 const today = date.getDate() + " " + month[date.getMonth()] + " " + date.getFullYear();
 
 function BlogPost(title, author, created_on, body, link_to_image, category){
-    this.author = author;
-    this.title = title;
+    this.author = titleCase(author);
+    this.title = titleCase(title);
     this.created_on = created_on;
     this.body = body;
     this.synopsis = truncateWords(body);
@@ -27,7 +27,14 @@ function truncateWords(text) {
 
     return words.slice(0, 25).join(" ") + "...";
 
-}
+};
+
+function titleCase(s) {
+    return s.toLowerCase()
+            .split(' ')
+            .map(word => word.charAt(0).toUpperCase() + word.slice(1))
+            .join(' ');
+};
 
 let blog_posts = [];
 const categories = new Set();
@@ -57,29 +64,42 @@ app.get("/posts/new", (req, res) =>{
     res.render("new_post.ejs", data);
 });
 
-app.get("/posts/:id/edit", (req, res) =>{
-    const id = blog_posts[req.params.id];
-    const data = {
-        page_title : "Edit Post",
-        posts:blog_posts,
-        tags: categories,
-        id: id,
-        is_new: false
-    };
-    blog_posts[id] = new BlogPost(req.body.title, req.body.author, today, req.body.content, req.body.image, req.body.category);
-    res.render("new_post.ejs", data);
-});
+app.get("/posts/:id/edit", (req, res) => {
 
-app.delete("/posts/:id/delete", (req, res) =>{
-    const id = blog_posts[req.params.id];
+    const id = Number(req.params.id);
+
     const data = {
-        page_title : "Home",
-        posts:blog_posts,
+        page_title: "Edit Post",
+        post: blog_posts[id],
         tags: categories,
+        is_new: false,
         id: id
     };
-    blog_posts.splice(id-1,id+1);
-    res.render("index.ejs", data);
+
+    res.render("new_post.ejs", data);
+
+});
+
+app.post("/posts/:id/edit", (req, res) =>{
+    const id = Number(req.params.id);
+
+    blog_posts[id] = new BlogPost(
+        req.body.title, 
+        req.body.author, 
+        today, 
+        req.body.content, 
+        req.body.image, 
+        req.body.category
+    );
+    res.redirect(`/posts/${id}`);
+});
+
+app.get("/posts/:id/delete", (req, res) =>{
+    const id = Number(req.params.id);
+    categories.delete(blog_posts[id].category);
+    blog_posts.splice(id, 1);
+    
+    res.redirect("/");
 });
 
 app.post("/posts", (req, res) =>{

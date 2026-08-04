@@ -2,25 +2,34 @@
 
 <article class="blog-post">
     <div class="container">
-        <h2 class="display-5 link-body-emphasis mb-1"><%= post.title %></h2>
+        <h2 class="display-5 link-body-emphasis mb-1 bodoni-moda-title"><%= post.title %></h2>
+        <br>
+        <img src="<%= post.link_to_image %>" alt="<%= post.title %>" class="blog-cover">
+        <br>
     </div>
-    <br>
-    <img src="<%= post.link_to_image %>" alt="<%= post.title %>" class="blog-cover">
-    <br>
+
     <div class="container">
         <br>
 
-        <div class="col-3">
-            <p class="blog-post-meta">
-                <%= post.created_on %> by <%= post.author %>
-            </p>
-        </div>
-        <div class="col-3">
-            <p class="blog-post-meta">
-                <a href="/posts/<%=id%>/edit">edit</a>
-                <a href="/posts/<%=id%>/delete">delete</a>
-            </p>
-        </div>
+<div class="d-flex justify-content-between align-items-center blog-post-meta">
+
+    <small class="text-body-secondary">
+        <%= post.created_on %> by <em>
+                <%= post.author %>
+            </em>
+    </small>
+
+    <div>
+        <a href="/posts/<%= id %>/edit" class="link-secondary me-3">
+            Edit
+        </a>
+
+        <a href="/posts/<%= id %>/delete" class="link-danger">
+            Delete
+        </a>
+    </div>
+
+</div>
 
 
         <hr>
@@ -29,5 +38,6 @@
     </div>
 
 </article>
+<br>
 
 <%- include("partials/footer.ejs") %>
