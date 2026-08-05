@@ -1,44 +1,74 @@
+:root {
+    /* Backgrounds */
+    --color-dark: #3a3042;
+    --color-light: #ddfdfe;
+
+    /* Accents */
+    --color-primary: #ff785a;
+    --color-muted: #808a9f;
+    --color-highlight: #edffd9;
+}
 
 .bodoni-moda-title {
     font-family: "Bodoni Moda", serif;
     font-optical-sizing: uset;
     font-weight: 700;
     font-style: normal;
-    color: #2A3D45;
 }
 
 body{
-    background-color: #f2f7f2;
+    background-color: var(--color-light);
+    height: 100%;
 }
 
 h1, h2{
-    color: #2A3D45;
+    color: var(--color-light);
 }
 
-.scribble-card {
+.post-card {
+
+    border-radius: 220px 220px 18px 18px;
+    height: 30em;
+    overflow: hidden;
+}
+
+.post-card-articles {
     position: relative;
-    padding: 3rem;
-}
-
-
-.scribble-border {
-    position: absolute;
-    inset: 0;
+    height: 30em;
     width: 100%;
-    height: 100%;
-    pointer-events: none;
+    box-sizing: border-box;
+    min-width: 0;
+    border-radius: 18px 18px 220px 220px;
+
+
+    background-color: var(--color-highlight);
+
+    overflow: hidden;
 }
 
 
-.scribble-border path {
-    fill: none;
-    stroke: #69A297;
-    stroke-width: 1;
+.post-card-image{
+    height: 12.5em;
+    width: 100%;
+    
+    align-self: center;
+    border-style: solid;
+    border-color: var(--color-dark);
+    border-width: 0.25em;
+    border-radius:  220px 220px 18px 18px;
+}
+
+.pc-main{
+    background-color: var(--color-dark);
+}
+
+.pc-secondary{
+    background-color: var(--color-primary);
 }
 
 
 .content {
-    position: relative;
+    display: flex;
 }
 
 .right{
@@ -46,25 +76,49 @@ h1, h2{
 }
 
 .text-primary-emphasis {
-    color: #a16874 !important;
+    color: var(--color-primary);
 }
 
 .shadow-sm {
-    box-shadow: #2A3D45 !important;
+    box-shadow: var(--color-muted);
 }
 
 .mb-0{
     color: #69A297;
+    padding-left: 7.5%;
+    padding-top: 5%;
+}
+
+.mb-1{
+    padding-left: 7.5%;
+    padding-top: 2%;
 }
 
 .card-text{
+    padding-left: 7.5%;
+    border-radius: 18px 18px 220px 220px;
+    margin-bottom: 5%;
     color: #84B59F;
-}
-.text-body-secondary{
-        --bs-text-opacity: 1;
-        color: #82b0a7 !important;
+    overflow: hidden;
 }
 
+.mb-auto{
+    margin-bottom: 5% !important;
+}
+
+.icon-link{
+    border-radius: 18px 18px 220px 220px;
+    align-self: center;
+}
+.text-body-secondary{
+    --bs-text-opacity: 1;
+    color: var(--color-primary);
+}
+
+.text-body-emphasis {
+    --bs-text-opacity: 1;
+    color: var(--color-primary) !important;
+}
 
 .blog-body {
     white-space: pre-wrap;
@@ -80,7 +134,7 @@ h1, h2{
 .bg-body-tertiary{
     width: 100%;
     bottom: 0;
-    background-color: #f2f7f2 !important;
+    background-color: var(--color-light);
 
 }
 
