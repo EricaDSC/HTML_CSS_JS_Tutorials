@@ -17,9 +17,35 @@ app.get("/", (req, res) => {
 
 app.post("/recipe", (req, res) => {
   //Step 3: Write your code here to make this behave like the solution website.
+  // const recipes = JSON.parse(recipeJSON);
+  let choice = req.body.choice;
+  let recipe = "";
+  switch(choice){
+    case "chicken":
+      recipe = JSON.parse(recipeJSON)[0];
+      break;
+    case "beef":
+      recipe = JSON.parse(recipeJSON)[1];
+      break;
+    case "fish":
+      recipe = JSON.parse(recipeJSON)[2];
+      break;
+    default:
+      break;
+  }
+
+  // const recipe = recipes.find(recipe => {
+  //   return recipe.ingredients.protein.name.toLowerCase() === choice.toLowerCase();
+  // });
+  const data = {
+    recipe: recipe
+  };
   //Step 4: Add code to views/index.ejs to use the recieved recipe object.
+  res.render("index.ejs",data);
 });
 
 app.listen(port, () => {
   console.log(`Server running on port: ${port}`);
+
+
 });
